@@ -1,0 +1,9 @@
+# Node
+node_modules/
+
+# MongoDB
+data/
+mongodb-macos-aarch64--8.2.3/
+
+# OS
+.DS_Store
